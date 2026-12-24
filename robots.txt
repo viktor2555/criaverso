@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /criaverso/
+
+Sitemap: https://viktor2555.github.io/criaverso/sitemap.xml
